@@ -1,5 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110">
-    <rect x="2" y="2" width="106" height="106" rx="20" fill="#fff8ef"/>
-    <g fill="none" stroke="#53652b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="55" cy="19" r="8"/><path d="M55 28v32M55 39l-18 13M55 39l18 10M55 60l-13 28M55 60l22-1 9-15"/></g>
-    <path d="M15 98h80" stroke="#edb99d" stroke-width="3" stroke-linecap="round"/>
-    </svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="title desc">
+<title id="title">رفع الركبة بالتبادل</title>
+<desc id="desc">رسم إرشادي مبسط لحركة رفع الركبة بالتبادل</desc>
+<defs>
+  <style>
+    .bg{fill:#fff8ef;stroke:#e9c9a9;stroke-width:8}
+    .clothes{fill:#687b3c;stroke:#354322;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}
+    .limb{fill:none;stroke:#687b3c;stroke-width:24;stroke-linecap:round;stroke-linejoin:round}
+    .skin{fill:#704a3c;stroke:#3b2924;stroke-width:8}
+    .shoe{fill:none;stroke:#3b2924;stroke-width:20;stroke-linecap:round}
+    .prop{fill:none;stroke:#a87545;stroke-width:18;stroke-linecap:round;stroke-linejoin:round}
+    .wall{fill:#ead9c6;stroke:#c9ad8f;stroke-width:5}
+    .mat{fill:#f4d9c6;stroke:#d9ad8c;stroke-width:4}
+    .floor{fill:none;stroke:#b7a47a;stroke-width:8;stroke-linecap:round}
+    .stick{fill:none;stroke:#a87545;stroke-width:18;stroke-linecap:round}
+    .motion{fill:none;stroke:#d98d73;stroke-width:8;stroke-linecap:round;stroke-dasharray:12 15}
+  </style>
+</defs>
+<rect x="18" y="18" width="604" height="564" rx="42" class="bg"/>
+<path d="M55 535 Q320 515 585 535" fill="none" stroke="#e6d8bd" stroke-width="5" stroke-linecap="round"/>
+
+<circle cx="285" cy="115" r="38" class="skin"/>
+<path d="M248 153 Q285 140 320 153 L340 310 L235 310 Z" class="clothes"/>
+<path d="M252 185 L205 280 L225 300 M315 185 L365 270 L420 270" class="limb"/>
+<path d="M250 305 L255 420 L245 510" class="limb"/>
+<path d="M320 305 L355 370 L315 420 L285 385" class="limb"/>
+<path d="M225 520 H260 M265 390 Q300 355 330 385" class="shoe"/>
+<path d="M345 330 Q385 355 365 395" class="motion"/>
+
+<g transform="translate(0 0)">
+  <circle cx="555" cy="72" r="24" fill="#f4d3c4"/>
+  <path d="M545 72 l8 9 17 -20" fill="none" stroke="#687b3c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
