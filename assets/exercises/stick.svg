@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="title desc">
+<title id="title">تحريك العصا أمام الجسم</title>
+<desc id="desc">رسم إرشادي مبسط لحركة تحريك العصا أمام الجسم</desc>
+<defs>
+  <style>
+    .bg{fill:#fff8ef;stroke:#e9c9a9;stroke-width:8}
+    .clothes{fill:#687b3c;stroke:#354322;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}
+    .limb{fill:none;stroke:#687b3c;stroke-width:24;stroke-linecap:round;stroke-linejoin:round}
+    .skin{fill:#704a3c;stroke:#3b2924;stroke-width:8}
+    .shoe{fill:none;stroke:#3b2924;stroke-width:20;stroke-linecap:round}
+    .prop{fill:none;stroke:#a87545;stroke-width:18;stroke-linecap:round;stroke-linejoin:round}
+    .wall{fill:#ead9c6;stroke:#c9ad8f;stroke-width:5}
+    .mat{fill:#f4d9c6;stroke:#d9ad8c;stroke-width:4}
+    .floor{fill:none;stroke:#b7a47a;stroke-width:8;stroke-linecap:round}
+    .stick{fill:none;stroke:#a87545;stroke-width:18;stroke-linecap:round}
+    .motion{fill:none;stroke:#d98d73;stroke-width:8;stroke-linecap:round;stroke-dasharray:12 15}
+  </style>
+</defs>
+<rect x="18" y="18" width="604" height="564" rx="42" class="bg"/>
+<path d="M55 535 Q320 515 585 535" fill="none" stroke="#e6d8bd" stroke-width="5" stroke-linecap="round"/>
+
+<!-- wooden stick -->
+<path d="M175 285 L445 205" class="stick"/>
+<circle cx="285" cy="110" r="38" class="skin"/>
+<path d="M250 148 Q285 135 320 148 L340 310 L235 310 Z" class="clothes"/>
+<path d="M255 180 L210 260 L190 280 M315 180 L385 220 L430 205" class="limb"/>
+<path d="M235 300 L250 420 L240 510 M325 300 L340 420 L350 510" class="limb"/>
+<path d="M220 520 H260 M330 520 H370" class="shoe"/>
+<path d="M150 270 Q180 220 230 215" class="motion"/>
+
+<g transform="translate(0 0)">
+  <circle cx="555" cy="72" r="24" fill="#f4d3c4"/>
+  <path d="M545 72 l8 9 17 -20" fill="none" stroke="#687b3c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
