@@ -47,7 +47,7 @@ function dayCompleted(iso){return !!state.garden[iso]?.done;}
 function sportIndexForToday(){return Math.min(5,Math.floor((dayNumber()-1)/14));}
 function sportSessions(i){if(!Array.isArray(state.sportDone[i]))state.sportDone[i]=[];return state.sportDone[i];}
 function recordSportSession(i,completed=true){const a=sportSessions(i),p=a.indexOf(todayISO());if(completed&&p<0)a.push(todayISO());if(!completed&&p>=0)a.splice(p,1);a.sort();state.sportDone[i]=a;}
-function markTask(id){const t={...todayTasks()};t[id]=!t[id];state.tasks[taskKey()]=t;if(id==='sport')recordSportSession(sportIndexForToday(),t[id]);const done=['walk','strength','stretch','sport'].every(k=>t[k]);state.garden[taskKey()]={...(state.garden[taskKey()]||{}),done,rest:!!state.menstrual};save();render();toast(done?'اكتملت مهمات اليوم! أضيفت زهرتك 🌹':id==='sport'?(t[id]?'سُجل تدريب الرياضة في بطاقتها 🏅':'أُلغي تسجيل جلسة الرياضة لهذا اليوم'):'تم تحديث المهمة');}
+function markTask(id){const t={...todayTasks()};t[id]=!t[id];state.tasks[taskKey()]=t;const done=['walk','strength','stretch','sport'].every(k=>t[k]);state.garden[taskKey()]={...(state.garden[taskKey()]||{}),done,rest:!!state.menstrual};save();render();toast(done?'اكتملت مهمات اليوم! أضيفت زهرتك 🌹':id==='sport'?(t[id]?'سُجل تدريب الرياضة في بطاقتها 🏅':'أُلغي تسجيل جلسة الرياضة لهذا اليوم'):'تم تحديث المهمة');}
 function setPage(p){currentPage=p;render();$$('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===p));window.scrollTo({top:0,behavior:'smooth'});}
 let currentPage='home';
 const flowerFor=iso=>state.garden[iso]?.rest?'🌿':dayCompleted(iso)?'🌹':'🥀';
