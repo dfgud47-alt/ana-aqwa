@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#8e174b">
+  <meta name="description" content="أنا أقوى — كل يوم أقوى، وكل تجربة إنجاز. رحلتك الرياضية اليومية.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>أنا أقوى | كل يوم أقوى</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="assets/icon-192.png" alt="أيقونة أنا أقوى">
+        <div><strong>أنا أقوى</strong><small>كل يوم أقوى.. وكل تجربة إنجاز</small></div>
+      </div>
+      <nav id="sideNav" aria-label="القائمة الرئيسية">
+        <button class="nav-link active" data-page="home">⌂ <span>الرئيسية</span></button>
+        <button class="nav-link" data-page="today">✦ <span>مهمات اليوم</span></button>
+        <button class="nav-link" data-page="sports">🏆 <span>رياضاتي</span></button>
+        <button class="nav-link" data-page="garden">🌸 <span>حديقتي</span></button>
+        <button class="nav-link" data-page="achievements">🏅 <span>إنجازاتي</span></button>
+        <button class="nav-link" data-page="reports">▥ <span>التقارير والتقويم</span></button>
+        <button class="nav-link" data-page="notes">▤ <span>مذكراتي</span></button>
+        <button class="nav-link" data-page="profile">♙ <span>شخصيتي والإعدادات</span></button>
+      </nav>
+      <div class="side-foot">🌙 <span>رحلتك بهدوء وثبات</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-brand" data-page="home"><img src="assets/icon-192.png" alt=""> أنا أقوى</button>
+        <div class="top-quote">ياصبرك... تصنعين الفرق 💗</div>
+        <div class="top-actions"><span id="todayDate"></span><button class="small-icon" id="installBtn" hidden title="تثبيت التطبيق">＋</button></div>
+      </header>
+      <section id="pageContent" class="page-content" aria-live="polite"></section>
+      <footer class="footer">كل يوم أقوى، وكل تجربة إنجاز 🌹</footer>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" id="bottomNav">
+    <button class="active" data-page="home">⌂<small>الرئيسية</small></button>
+    <button data-page="today">✦<small>مهماتي</small></button>
+    <button data-page="garden">🌸<small>حديقتي</small></button>
+    <button data-page="reports">▥<small>تقاريري</small></button>
+    <button data-page="profile">♙<small>شخصيتي</small></button>
+  </nav>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
